@@ -1,0 +1,7 @@
+# Python 3.10-3.12 with NVIDIA CUDA GPU
+taichi>=1.7.0
+numpy>=1.24.0
+plyfile>=1.0.0
+pillow>=10.0.0
+# Optional if running with --no_usd:
+usd-core>=24.0
